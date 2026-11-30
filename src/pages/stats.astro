@@ -612,7 +612,7 @@ import TerminalShell from '../components/TerminalShell.astro';
     // Parse actual historical data
     const labels = visits.map((v: any) => {
       const date = new Date(v.date);
-      return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: '2-digit' });
     });
     const values = visits.map((v: any) => v.value);
 
