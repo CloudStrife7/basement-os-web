@@ -4,7 +4,7 @@
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 965,
+    "total_unlocks": 966,
     "counts": {
       "basement_first_visit_achievement": 310,
       "basement_regular_visitor_achievement": 16,
@@ -34,7 +34,7 @@
       "basement_heavy_rain_earned": 56,
       "basement_night_owl_earned": 146,
       "basement_early_bird_earned": 130,
-      "basement_weekend_warrior_earned": 127,
+      "basement_weekend_warrior_earned": 128,
       "basement_streak_master_earned": 0,
       "basement_party_animal_earned": 2
     }
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-12T04:13:15.411Z"
+  "last_updated": "2026-12-12T18:10:02.539Z"
 }
