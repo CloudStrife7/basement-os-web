@@ -4,7 +4,7 @@
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 972,
+    "total_unlocks": 973,
     "counts": {
       "basement_first_visit_achievement": 310,
       "basement_regular_visitor_achievement": 16,
@@ -14,7 +14,7 @@
       "basement_hottub_hero_achievement": 8,
       "basement_century_club_achievement": 4,
       "basement_lower_legend_achievement": 0,
-      "basement_quick_visit_earned": 104,
+      "basement_quick_visit_earned": 105,
       "basement_hangout_earned": 23,
       "basement_party_time_earned": 12,
       "basement_2_legit_2_quit_earned": 6,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-13T16:23:16.803Z"
+  "last_updated": "2026-12-13T16:30:21.053Z"
 }
