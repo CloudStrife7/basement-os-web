@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:00:27.294Z",
+  "updated_at": "2026-12-14T00:00:31.738Z",
   "description": "Historical stats from Grafana via n8n. Auto-updated every 30 minutes.",
   "visits": [
     {
@@ -211,7 +211,7 @@
       "value": 3580
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "value": 3594
     }
   ],
@@ -425,7 +425,7 @@
       "value": 140
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "value": 140
     }
   ]
