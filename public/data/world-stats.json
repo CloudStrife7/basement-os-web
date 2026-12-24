@@ -40,7 +40,7 @@
     }
   },
   "tales": {
-    "total_reads": 18,
+    "total_reads": 19,
     "story_reads": {
       "APIECE": 4,
       "BRITANNIA": 1,
@@ -54,7 +54,7 @@
       "MCGILLICUDDY": 0,
       "OAKENFOLD": 0,
       "PICTOCHAT": 1,
-      "PINGU": 0,
+      "PINGU": 1,
       "ROBODAD": 1,
       "SNACKSAUSAGE": 2,
       "STARRYNIGHT": 2,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-24T06:09:02.455Z"
+  "last_updated": "2026-12-24T06:09:17.505Z"
 }
