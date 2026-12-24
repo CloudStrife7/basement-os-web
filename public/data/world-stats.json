@@ -40,7 +40,7 @@
     }
   },
   "tales": {
-    "total_reads": 15,
+    "total_reads": 16,
     "story_reads": {
       "APIECE": 4,
       "BRITANNIA": 1,
@@ -49,7 +49,7 @@
       "COLDCUP": 1,
       "DISTRACTION": 1,
       "HEATNET": 1,
-      "IDIOT": 0,
+      "IDIOT": 1,
       "LOSTFEST": 0,
       "MCGILLICUDDY": 0,
       "OAKENFOLD": 0,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-24T06:08:12.335Z"
+  "last_updated": "2026-12-24T06:08:32.409Z"
 }
