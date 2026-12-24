@@ -40,12 +40,12 @@
     }
   },
   "tales": {
-    "total_reads": 11,
+    "total_reads": 12,
     "story_reads": {
       "APIECE": 4,
       "BRITANNIA": 1,
       "BRUCEJUICE": 1,
-      "CHIPS": 1,
+      "CHIPS": 2,
       "COLDCUP": 0,
       "DISTRACTION": 0,
       "HEATNET": 0,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-24T06:07:22.198Z"
+  "last_updated": "2026-12-24T06:07:27.225Z"
 }
