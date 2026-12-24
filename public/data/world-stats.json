@@ -40,7 +40,7 @@
     }
   },
   "tales": {
-    "total_reads": 20,
+    "total_reads": 21,
     "story_reads": {
       "APIECE": 4,
       "BRITANNIA": 1,
@@ -52,7 +52,7 @@
       "IDIOT": 1,
       "LOSTFEST": 0,
       "MCGILLICUDDY": 0,
-      "OAKENFOLD": 0,
+      "OAKENFOLD": 1,
       "PICTOCHAT": 2,
       "PINGU": 1,
       "ROBODAD": 1,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-24T06:09:32.578Z"
+  "last_updated": "2026-12-24T06:09:47.541Z"
 }
