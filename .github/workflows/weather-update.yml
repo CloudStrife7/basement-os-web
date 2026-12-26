@@ -5,6 +5,12 @@ on:
     # Hourly - weather doesn't change fast enough for 5-min polling
     # VRChat module caches for 2-10 min anyway
     - cron: '0 * * * *'
+  # GitHub skips most scheduled runs (3-4 a day instead of 24, December 2026).
+  # The NAS saves this file every hour on the hour, so its push is the real clock.
+  push:
+    branches: [ main ]
+    paths:
+      - 'public/data/vrchat-world.json'
   workflow_dispatch:
 
 concurrency:
