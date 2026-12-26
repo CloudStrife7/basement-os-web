@@ -7,7 +7,7 @@ to make this nostalgic basement dream a reality.
 [PROJECT ARCHITECTS]
 GAMEFUEL           - Core Development & Vision
 Relishands         - Lower Level 1.0 Co-Creator
-millerpc_          - Lower Level 2.0 World Creator
+millerpc_          - LL2.0 Basement Builder
 Claude             - Assistant Developer
 ═════════════════════════════════════════════
 [FOUNDING BASEMENT CREW]
