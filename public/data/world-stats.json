@@ -62,7 +62,7 @@
     }
   },
   "apps": {
-    "total_opens": 865,
+    "total_opens": 866,
     "app_opens": {
       "Dashboard": 0,
       "Weather": 0,
@@ -77,7 +77,7 @@
       "Support": 30,
       "Analytics": 0,
       "Keypad": 65,
-      "Tales": 51
+      "Tales": 52
     }
   },
   "keypad": {
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-28T06:16:20.984Z"
+  "last_updated": "2026-12-28T06:16:25.885Z"
 }
