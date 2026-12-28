@@ -4,9 +4,9 @@
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 1029,
+    "total_unlocks": 1030,
     "counts": {
-      "basement_first_visit_achievement": 328,
+      "basement_first_visit_achievement": 329,
       "basement_regular_visitor_achievement": 17,
       "basement_shag_squad_achievement": 11,
       "basement_basement_dweller_achievement": 8,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-28T06:17:16.077Z"
+  "last_updated": "2026-12-28T06:17:21.034Z"
 }
