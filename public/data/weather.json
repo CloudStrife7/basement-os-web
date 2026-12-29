@@ -1,8 +1,8 @@
 {
-  "temperature": "30°F",
+  "temperature": "29°F",
   "condition": "Overcast",
   "location": "Fond du Lac, WI",
-  "timestamp": "2026-12-29 02:00:31",
-  "last_updated": 1798509631.528477,
+  "timestamp": "2026-12-29 07:00:54",
+  "last_updated": 1798527654.578347,
   "status": "online"
 }
